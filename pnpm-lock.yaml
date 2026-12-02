@@ -15,8 +15,8 @@ overrides:
   braces: ^3.0.3
   ember-source-channel-url: ^3.0.0
   cacheable-request: ^10.2.7
-  cross-spawn@6: ^6.0.7
-  cross-spawn@7: ^7.1.0
+  cross-spawn@6: ^6.0.10
+  cross-spawn@7: ^7.1.2
   engine.io: ^6.6.12
   flatted: ^3.4.0
   glob-parent: ^5.1.2
