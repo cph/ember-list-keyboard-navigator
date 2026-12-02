@@ -99,6 +99,8 @@
     "set-value": "^4.0.1",
     "socket.io": "^2.5.1",
     "socket.io-parser": "^3.4.5",
+    "terser@4": "^4.8.2",
+    "terser@5": "^5.51.3",
     "xmldom": "github:xmldom/xmldom#0.7.0",
     "xmlhttprequest-ssl": "^1.6.2",
     "ws": "^7.5.11"
