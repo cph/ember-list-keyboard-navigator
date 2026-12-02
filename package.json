@@ -81,6 +81,7 @@
     "braces": "^3.0.3",
     "ember-source-channel-url": "^3.0.0",
     "cacheable-request": "^10.2.7",
+    "engine.io": "^6.6.12",
     "flatted": "^3.4.0",
     "glob-parent": "^5.1.2",
     "handlebars": "^4.7.10",
@@ -97,12 +98,13 @@
     "qs": "^6.16.1",
     "semver": "^7.5.2",
     "set-value": "^4.0.1",
-    "socket.io": "^2.5.1",
-    "socket.io-parser": "^3.4.5",
+    "socket.io": "^4.8.1",
+    "socket.io-parser": "^4.2.4",
     "terser@4": "^4.8.2",
     "terser@5": "^5.51.3",
+    "testem": "~3.18.0",
     "xmldom": "github:xmldom/xmldom#0.7.0",
     "xmlhttprequest-ssl": "^1.6.2",
-    "ws": "^7.5.11"
+    "ws": "^8.17.1"
   }
 }
