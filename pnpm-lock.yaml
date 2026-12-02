@@ -37,8 +37,6 @@ overrides:
   terser@4: ^4.8.2
   terser@5: ^5.51.3
   testem: ~3.18.0
-  xmldom: github:xmldom/xmldom#0.7.0
-  xmlhttprequest-ssl: ^1.6.2
   ws: ^8.23.0
 
 importers:
