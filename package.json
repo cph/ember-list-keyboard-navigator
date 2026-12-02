@@ -103,6 +103,6 @@
     "terser@5": "^5.51.3",
     "xmldom": "github:xmldom/xmldom#0.7.0",
     "xmlhttprequest-ssl": "^1.6.2",
-    "ws": "^7.5.11"
+    "ws": "^7.5.14"
   }
 }
