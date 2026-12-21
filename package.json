@@ -99,7 +99,7 @@
     "package-json": "^7.0.0",
     "printf": "^0.6.1",
     "qs": "^6.16.1",
-    "semver": "^7.5.2",
+    "semver": "^7.8.6",
     "set-value": "^4.0.1",
     "socket.io": "^4.8.1",
     "socket.io-parser": "^4.2.7",
